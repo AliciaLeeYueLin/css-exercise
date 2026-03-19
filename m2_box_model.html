@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Box Model Example</title>
+        
+    <style>
+        
+        .content-box{
+             box-sizing:content-box;
+        width:300px;
+        height:200px;
+        background-color:lightblue;
+        padding: 20px;
+        border: 5px solid blue;
+        }        
+        </style>
+    
+    <style>
+        .border-box{
+             box-sizing: border-box;
+        width:300px;
+        height:200px;
+        background-color: lightblue;
+        padding: 20px;
+        border: 5px solid blue;
+        }        
+</style>    
+ <body>
+    <div class="content-box">
+         <h3>Content-Box</h3>
+         <p>Total width=Specific width+left padding+right padding+left border+right border
+            Total width=300px+10px+10px+5px+5px
+            Total width=330px
+         </p>
+        </div>
+   
+    <br><br>
+    <div class="border-box">
+    <h3>Border-Box</h3>
+    <p>Border-box cauclates the width based on the content,padding and border.</p>
+</div>
+</body>
+</html>
